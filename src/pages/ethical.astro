@@ -1,0 +1,15 @@
+---
+import "../styles/global.css";
+import Layout from "../layouts/Layout.astro";
+import { Image } from "astro:assets";
+import Sustain from '../assets/images/SDG_poster.webp'
+
+
+---
+<main class="bg-dacBlue-950">
+  <Layout title="Ethical">
+    <section id="Sustain" class="min-h-screen flex items-center justify-center rounded-full bg-dacBlue-950">
+      <Image src={Sustain} alt="Sustainable Development Goals" />
+    </section>
+  </Layout>
+</main>

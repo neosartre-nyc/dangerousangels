@@ -42,14 +42,14 @@
 }
 
 @theme {
-  --animate-fade-in: fadeIn .8s ease-out forwards;
-
+  --animation: var(--animate-fadeIn .8s ease-out forwards);
+  
   @keyframes fadeIn {
     0% {
       opacity: 0;
       transform: translateY(30px);
     }
-
+    
     100% {
       opacity: 1;
       transform: translateY(0);
@@ -57,6 +57,15 @@
   }
 }
 
+@theme {
+  --animation: var(--animate-pulse); /* pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite */
+  
+  @keyframes pulse {
+    50% {
+      opacity: 0.5;
+    }
+  }
+}
 
 @layer components {
   .footer {
@@ -101,12 +110,13 @@
     margin: 1rem 0rem 1rem 2rem;
     text-indent: 0rem;
     border-left-width: thick;
-    font-size:larger;
+    font-size: larger;
     font-weight: 500;
     border-left-color: var(--color-dacRed-900);
     padding: 1rem 1rem 1rem 1rem;
   }
-    .prose h4 {
+  
+  .prose h4 {
     text-indent: 0rem;
     font-weight: 500;
     font-size: large;
